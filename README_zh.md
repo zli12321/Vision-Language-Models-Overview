@@ -380,6 +380,7 @@
 | [ExtractBench](https://arxiv.org/abs/2607.29677) | Schema-Guided Enterprise Document Extraction | Scored against a target schema rather than free-form answers | - | - | [Paper](https://arxiv.org/abs/2607.29677) |
 | [ConfBench](https://arxiv.org/abs/2608.01792) | Confidence Calibration on Document Extraction | Asks whether the model knows when it is wrong, not only whether it is right | - | - | [Paper](https://arxiv.org/abs/2608.01792) |
 | [TableVision](https://arxiv.org/abs/2604.03660) | Spatially Grounded Table Reasoning | 3-level Cognitive Eval | Human | 6.8 (13 sub-categories) | [Paper](https://arxiv.org/abs/2604.03660) |
+| [MMESGBench](https://arxiv.org/abs/2507.18932) | Multimodal Long-Document ESG QA (Single-/Cross-Page, Unanswerable) | Ans Match | Human-AI (Expert-Validated) | 0.93 | [Repo](https://github.com/Zhanglei1103/MMESGBench) |
 | [TextVQA](https://arxiv.org/pdf/1904.08920) | Visual Text Understanding | Ans Match | Expert | 28.6 | [Repo](https://github.com/facebookresearch/mmf) |
 | [DocVQA](https://arxiv.org/pdf/2007.00398) | Document VQA | Ans Match | Crowd | 50 | [Site](https://www.docvqa.org/) |
 | [ChartQA](https://arxiv.org/abs/2203.10244) | Chart Graphic Understanding | Ans Match | Crowd / Synth | 32.7 | [Repo](https://github.com/vis-nlp/ChartQA) |
