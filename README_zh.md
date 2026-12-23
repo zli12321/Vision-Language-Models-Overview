@@ -234,6 +234,7 @@
 
 | 模型 | 日期 | 类型 | 规模 / 许可 | 关键结果 | 链接 |
 |-------|------|------|-----------------|------------|-------|
+| [Ψ-0.6](https://arxiv.org/abs/2610.32177) | 10/23/2026 | 统一的自回归视觉语言世界模型 | 8B | 学习选择深度、光流、相机位姿或想象的视图来回答视觉问题 | [项目](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) · [GitHub](https://github.com/neuroailab/psi-0.6) |
 | [Puffin-World](https://arxiv.org/abs/2609.04196) | 09/03/2026 | 统一多模态模型，**原生 3D 世界状态** —— 通过 Omni-Camera 表示联合建模重力/纬度、深度与图像 | Puffin-16M 数据集；开源代码与权重 | 把物理理解、空间仿真、3D 世界生成与重建整合进同一架构 | [Paper](https://arxiv.org/abs/2609.04196) · [Project](https://kangliao929.github.io/projects/puffin-world/) |
 | [SolarWM](https://arxiv.org/abs/2609.02886) | 09/02/2026 | 开源**交互式视频世界模型**基座；可重构的多源数据引擎 + 基于 Wan2.2 / LTX-2.5 / MiniMax-H3 的骨干原生适配 | 5B、12B、20B、33B；CC BY 4.0 | 仅在 5 秒序列上训练即可支持分钟级到小时级实时 rollout；数据 + 流水线 + 权重 + 框架全部开源 | [Paper](https://arxiv.org/abs/2609.02886) · [Project](https://junchao-cs.github.io/SolarWM-Web/) |
 | [ZimaBlue](https://arxiv.org/abs/2609.00188) | 08/31/2026 | 通用**世界-行动模型**，>12 万小时人类 + 机器人第一视角视频预训练；异步 Slow-Fast 架构 | 120,000+ 小时 | 随预训练视频规模增大，零样本真机成功率 **36.1% → 77.8%**；RTX 4090 上 30 Hz | [Paper](https://arxiv.org/abs/2609.00188) |
