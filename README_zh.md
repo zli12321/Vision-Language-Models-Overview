@@ -396,6 +396,7 @@
 | [VGI-Bench](https://arxiv.org/abs/2608.19583) | Visual Intelligence in Video Generation Models | 探测生成器自身的场景理解 | - | - | [Paper](https://arxiv.org/abs/2608.19583) |
 | [FilmBench](https://arxiv.org/abs/2607.24241) | Film-Grade Cinematic Video Generation | Craft criteria — shot grammar, continuity, staging | - | - | [Paper](https://arxiv.org/abs/2607.24241) |
 | [MPIE-Bench](https://arxiv.org/abs/2607.27616) | Anatomically Plausible Multi-Person Interaction Editing | Anatomical plausibility under multi-subject edits | - | - | [Paper](https://arxiv.org/abs/2607.27616) |
+| [MultiBanana](https://arxiv.org/abs/2511.22989) | Multi-Reference Image Generation & Editing (up to 8 references) | MLLM 评审（Gemini 2.5、GPT-5），五项标准，1–10 分 | Gemini + 人工检查 | 3.77（3,769 个任务） | [Repo](https://github.com/matsuolab/multibanana) |
 | [MSCOCO‑30K](https://arxiv.org/pdf/1405.0312) | Text‑to‑Image | BLEU, ROUGE, Sim | MTurks | 30 | [Site](https://cocodataset.org/#home) |
 | [GenAI‑Bench](https://arxiv.org/pdf/2406.13743) | Text‑to‑Image | Human Rating | Human | 80 | [HF](https://huggingface.co/datasets/BaiqiL/GenAI-Bench) |
 
