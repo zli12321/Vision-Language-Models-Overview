@@ -312,6 +312,7 @@ World models moved from research demos to release-grade artifacts in mid-2026: u
 | [TOC-Bench](https://arxiv.org/abs/2605.09904) | Temporal Object Consistency for Video-LLMs | 3-layer temporal-necessity filtering; identity/continuity through occlusion & state change | Human-verified | 2.3 (2,323 QA / 1,951 videos) | [Paper](https://arxiv.org/abs/2605.09904) |
 | [VideoZeroBench](https://arxiv.org/abs/2604.01569) | Spatio-temporal Evidence Verification for Long-Video QA | 5-level progressive evidence tightening | Human | 0.5 (500 questions, 13 domains) | [Paper](https://arxiv.org/abs/2604.01569) |
 | [Video-Oasis](https://arxiv.org/abs/2603.29616) | Diagnostic Meta-benchmark for Video Understanding | Measures % solvable without visual/temporal context | Meta-analysis | — | [Paper](https://arxiv.org/abs/2603.29616) |
+| [GameplayQA](https://arxiv.org/abs/2603.24329) | Multi-POV Gameplay Video Understanding (self / other agents / world) | MC | — | 2.4 (9 games) | [Repo](https://github.com/HATS-ICT/GameplayQA) |
 | [LoVR](https://arxiv.org/abs/2505.13928) | Long Video Retrieval in Multimodal Contexts | Retrieval accuracy | — | — | [Paper](https://arxiv.org/abs/2505.13928) |
 | [MMOU](https://arxiv.org/abs/2603.14145) | Omni-modal Long Video Understanding | MC | Human | 15 (9,038 videos) | [Paper](https://arxiv.org/abs/2603.14145) |
 | [Video-MMMU](https://arxiv.org/abs/2501.13826) | Knowledge Acquisition from Professional Videos | MC + Knowledge Gain | Expert | 0.9 (300 videos) | [Paper](https://arxiv.org/abs/2501.13826) |

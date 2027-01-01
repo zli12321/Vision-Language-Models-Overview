@@ -317,6 +317,7 @@
 | [Video-IFBench](https://arxiv.org/abs/2608.25529) | Instruction Following in Video Understanding | - | - | - | [Paper](https://arxiv.org/abs/2608.25529) |
 | [GST-Bench](https://arxiv.org/abs/2608.05747) | Global Spatial Awareness from Continuous Video | Long-traversal scene integration (vs. single-viewpoint local perception) | - | - | [Paper](https://arxiv.org/abs/2608.05747) |
 | [ChronoVision](https://arxiv.org/abs/2608.05631) | Multi-step Temporal Reasoning | Latent state reconstruction | - | - | [Paper](https://arxiv.org/abs/2608.05631) |
+| [GameplayQA](https://arxiv.org/abs/2603.24329) | Multi-POV Gameplay Video Understanding (self / other agents / world) | MC | — | 2.4 (9 games) | [Repo](https://github.com/HATS-ICT/GameplayQA) |
 | [MMOU](https://arxiv.org/abs/2603.14145) | Omni-modal Long Video Understanding | MC | Human | 15 (9,038 videos) | [Paper](https://arxiv.org/abs/2603.14145) |
 | [Video-MMMU](https://arxiv.org/abs/2501.13826) | Knowledge Acquisition from Professional Videos | MC + Knowledge Gain | Expert | 0.9 (300 videos) | [Paper](https://arxiv.org/abs/2501.13826) |
 | [MMVU](https://arxiv.org/abs/2501.12380) | Expert-Level Multi-Discipline Video Understanding | MC | Expert | 3 (27 subjects) | [Paper](https://arxiv.org/abs/2501.12380) |
